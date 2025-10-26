@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loan Portal - Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Loan Portal</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="register.html" class="nav-link">Login</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-card">
+      <div class="hero-left">
+        <h1>Fast. Trusted. Transparent.</h1>
+        <p>Apply for loans, track status, and manage repayments — all in one secure place.</p>
+        <div class="cta-row">
+          <a href="register.html" class="btn primary">Get Started</a>
+          <a href="register.html" class="btn ghost">Sign in</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="stat">
+          <div class="stat-num">1M+</div>
+          <div class="stat-label">Users Secured</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">₹500B+</div>
+          <div class="stat-label">Loans Processed</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> Loan Portal. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>

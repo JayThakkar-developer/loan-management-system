@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loan Portal - Apply</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Loan Portal</div>
+    <nav class="nav">
+      <a href="apply.html" class="nav-link active">Apply</a>
+      <a href="status.html" class="nav-link">Status</a>
+      <a href="#" id="logoutBtn" class="nav-link hidden">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="dashboard">
+      <aside class="side-card">
+        <div class="profile">
+          <div class="avatar">LP</div>
+          <div>
+            <div id="userName" class="profile-name">User</div>
+            <div id="userEmail" class="muted">email@example.com</div>
+          </div>
+        </div>
+
+        <nav class="side-nav">
+          <a href="apply.html" class="side-link active">Apply Loan</a>
+          <a href="status.html" class="side-link">Track Status</a>
+        </nav>
+      </aside>
+
+      <section class="content">
+        <div class="card">
+          <div class="card-header">
+            <h3>Apply for a new loan</h3>
+            <p class="muted">Fill basic details. Our officer will review it.</p>
+          </div>
+
+          <form id="loanForm" class="form-grid">
+            <input name="amount" placeholder="Loan amount (₹)" required />
+            <select name="type" required>
+              <option value="">Select loan type</option>
+              <option>Home Loan</option>
+              <option>Personal Loan</option>
+              <option>Car Loan</option>
+            </select>
+            <input name="tenure" placeholder="Tenure (years)" required />
+            <div class="actions">
+              <button class="btn primary" type="submit">Submit Application</button>
+              <a href="status.html" class="btn ghost">View Status</a>
+            </div>
+          </form>
+
+          <p id="loanMsg" class="muted"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

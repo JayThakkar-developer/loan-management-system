@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loan Portal - Login / Register</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Loan Portal</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="auth-grid">
+      <div class="promo-panel">
+        <h2>Welcome to Loan Portal</h2>
+        <p>Secure applications. Real-time tracking. Friendly rates.</p>
+        <ul class="features">
+          <li>Quick approvals</li>
+          <li>Transparent status updates</li>
+          <li>Secure data storage</li>
+        </ul>
+        <div class="small-note">Already registered? Use the login panel on the right.</div>
+      </div>
+
+      <div class="card auth-card">
+        <div class="card-header">
+          <h3>Register</h3>
+        </div>
+        <form id="registerForm" class="form">
+          <input name="name" placeholder="Full name" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="password" type="password" placeholder="Password" required />
+          <button class="btn primary" type="submit">Create account</button>
+        </form>
+
+        <hr class="divider" />
+
+        <div class="card-header">
+          <h3>Login</h3>
+        </div>
+        <form id="loginForm" class="form">
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="password" type="password" placeholder="Password" required />
+          <button class="btn primary" type="submit">Sign in</button>
+        </form>
+
+        <p id="responseMsg" class="muted"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

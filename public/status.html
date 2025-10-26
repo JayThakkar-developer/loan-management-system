@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loan Portal - Status</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Loan Portal</div>
+    <nav class="nav">
+      <a href="apply.html" class="nav-link">Apply</a>
+      <a href="status.html" class="nav-link active">Status</a>
+      <a href="#" id="logoutBtn" class="nav-link hidden">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="status-wrap">
+      <div class="card status-card">
+        <div class="card-header">
+          <h3>Loan Application Status</h3>
+        </div>
+
+        <div class="status-body">
+          <div class="status-pill" id="statusPill">Checking...</div>
+          <div class="status-info">
+            <p id="statusText" class="muted">We will display the current decision and next steps here.</p>
+            <div class="status-actions">
+              <a href="apply.html" class="btn ghost">Apply another loan</a>
+              <a href="#" id="refreshBtn" class="btn primary">Refresh</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
